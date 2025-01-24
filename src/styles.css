@@ -1,0 +1,14 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+}
+
+
+#canvas-container {
+    height: 100vh !important;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
